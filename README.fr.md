@@ -19,7 +19,7 @@
 
 ## 💼 Expérience
 
-#### 🧪 Ingénieur IA — *ISIA Lab, Université de Mons, Belgique* `Mars 2026 – Mai 2026`
+#### 🧪 Optimisation de modèles d'apprentissage — *ISIA Lab, Université de Mons, Belgique* `Mars 2026 – Mai 2026`
 > Compression de modèles · NLP · Vision par ordinateur
 
 - Optimisation de modèles **BERT et ViT** par élagage, quantification et distillation, pour réduire leur taille et leur latence d'inférence
@@ -29,7 +29,7 @@
 
 `PyTorch` `HuggingFace` `Transformers` `DistilBERT` `MobileViT` `Fasterai` `Fasterbench`
 
-#### 🏦 Développeur Full-Stack & Data — *FGA, Cotonou, Bénin* `Mars 2025 – Févr. 2026`
+#### 🏦 Développeur Full-Stack & Data Engineer — *FGA, Cotonou, Bénin* `Mars 2025 – Févr. 2026`
 > Plateforme de gestion de fonds et de sinistres · Back-end · Intégration de données
 
 - Conduite du projet de bout en bout : recueil du besoin avec les utilisateurs métier, conception, réalisation, recette, déploiement et support
@@ -40,7 +40,7 @@
 
 `PostgreSQL` `Node.js` `TypeScript` `Vue.js` `Microsoft SQL Server` `Linux`
 
-#### 📊 Consultant Data & BI — *Superquinquin, Lille, France* `Oct. 2025 – Janv. 2026`
+#### 📊 Pipelines ETL et restitution BI — *Superquinquin, Lille, France* `Oct. 2025 – Janv. 2026`
 > Stratégie data · ETL · Business Intelligence
 
 - Définition d'indicateurs de pilotage pour appuyer les décisions de la direction
@@ -51,7 +51,7 @@
 
 ## 🚀 Projets
 
-#### 🤖 Runtime d'IA embarquée — *JUNIA ISEN, Lille* `Nov. 2024 – Juin 2025`
+#### 🤖  — *JUNIA ISEN, Lille* `Nov. 2024 – Juin 2025`
 > Déploiement edge · Systèmes · Performance
 
 - Déploiement d'une chaîne d'inférence **YOLOv8** sur accélérateur matériel, avec une image Linux sur mesure construite avec **Buildroot**

@@ -19,7 +19,7 @@
 
 ## 💼 Experience
 
-#### 🧪 Model compression — *ISIA Lab, University of Mons, Belgium* `Mar 2026 – May 2026`
+#### 🧪 Compression de modèles — *ISIA Lab, University of Mons, Belgium* `Mar 2026 – May 2026`
 > Model Compression · NLP · Computer Vision
 
 - Applied **pruning, quantization, and knowledge distillation** to compress BERT & ViT models and reduce inference latency

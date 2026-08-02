@@ -19,7 +19,7 @@
 
 ## 💼 Expérience
 
-#### 🧪 Optimisation de modèles d'apprentissage — *ISIA Lab, Université de Mons, Belgique* `Mars 2026 – Mai 2026`
+#### 🧪 Compression de modèles — *ISIA Lab, Université de Mons, Belgique* `Mars 2026 – Mai 2026`
 > Compression de modèles · NLP · Vision par ordinateur
 
 - Optimisation de modèles **BERT et ViT** par élagage, quantification et distillation, pour réduire leur taille et leur latence d'inférence

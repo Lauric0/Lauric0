@@ -19,7 +19,7 @@
 
 ## 💼 Experience
 
-#### 🧪 AI Engineer — *ISIA Lab, University of Mons, Belgium* `Mar 2026 – May 2026`
+#### 🧪 Model compression — *ISIA Lab, University of Mons, Belgium* `Mar 2026 – May 2026`
 > Model Compression · NLP · Computer Vision
 
 - Applied **pruning, quantization, and knowledge distillation** to compress BERT & ViT models and reduce inference latency
@@ -40,7 +40,7 @@
 
 `PostgreSQL` `Node.js` `TypeScript` `Vue.js` `Microsoft SQL Server` `Linux`
 
-#### 📊 Data & BI Consultant — *Superquinquin, Lille, France* `Oct 2025 – Jan 2026`
+#### 📊 ETL Pipelines and BI Reporting — *Superquinquin, Lille, France* `Oct 2025 – Jan 2026`
 > Data Strategy · ETL · Business Intelligence
 
 - Developed data strategies and KPI frameworks to support growth and executive decision-making

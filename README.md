@@ -140,8 +140,6 @@ I'm always happy to exchange ideas with people working on similar topics — a t
 
 ---
 
-> *"In God we trust; all others must bring data."* — W. Edwards Deming
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Lauric0&style=flat-square&color=grey" alt="Profile views"/>
 </p>

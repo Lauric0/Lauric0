@@ -131,15 +131,6 @@ Toujours partant pour échanger avec des personnes qui travaillent sur des sujet
 
 ---
 
-## 📊 Statistiques GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lauric0&show_icons=true&theme=default&hide_border=true&count_private=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lauric0&layout=compact&theme=default&hide_border=true" height="150"/>
-</p>
-
----
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Lauric0&style=flat-square&color=grey" alt="Profile views"/>
 </p>

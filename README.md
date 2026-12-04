@@ -1,6 +1,6 @@
 # Hi there, I'm **Lauric GBOZO** 👋
 
-**Big Data & AI Engineer** — model optimization, data engineering, and full-stack development.
+**Data & AI Engineer | Machine Learning · MLOps** — Model Optimization and full-stack development.
 
 🇬🇧 **English** · 🇫🇷 [Version française](README.fr.md)
 
